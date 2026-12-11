@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: DD48CE3E.
+CRC32 da ROM depois do patch: 1DE797F6.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -200,8 +200,11 @@ O que muda:
     do corpo dele); nas costas do Bass ela faltava, então ganhou mais um pedaço, feito com um
     desenho do próprio escudo, e o oval fica inteiro. No começo e no fim do slide o Mega Man usa
     só a metade de cima do escudo: no Bass, ao inclinar e ao se levantar, aparecia meio escudo
-    (ou nenhum); agora esses quadros também usam o escudo inteiro, encaixado nas costas em cada
-    quadro. A área do escudo que rebate tiros continua a mesma.
+    (ou nenhum); agora esses quadros também usam o escudo inteiro. Em cada quadro do dash o
+    escudo fica bem encaixado nas costas, quase todo escondido atrás do corpo e do cabelo: só a
+    borda aparece, por cima do cabelo e ao longo das costas, num pedaço só (antes ele saía para
+    fora das costas e o cabelo o dividia em dois, com um vão no meio). A área do escudo que
+    rebate tiros continua a mesma.
   - Corrigido: subindo e descendo a escada com o escudo, o escudo balançava para o lado contrário
     do Bass (quando o Bass ia para a esquerda, o escudo ia para a direita). Agora o escudo usa o
     quadro da escada do outro lado do balanço e acompanha o Bass.
