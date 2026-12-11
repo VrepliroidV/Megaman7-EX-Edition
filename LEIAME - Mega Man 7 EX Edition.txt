@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: 1DE797F6.
+CRC32 da ROM depois do patch: 6AF95E02.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -412,9 +412,9 @@ O que muda:
   (pulando ou caindo), apertar A faz o Bass voar para a frente na mesma altura, com os mesmos
   quadros e o mesmo rastro do voo acima, um pouco mais devagar que no v36 (3 pixels por quadro).
   Segurando A ele continua voando por até 1,5 segundo; soltando A, batendo numa parede ou no fim
-  do tempo, ele cai. Apertando para cima durante o voo ele sobe um pouco (cerca de 25 pixels) e
-  depois cai. É um voo por pulo: só volta depois de pisar no chão. Ele não faz curvas nem fica
-  girando (no v36 voar em círculos travava o jogo). Dá para usar depois do voo do pulo de novo
+  do tempo, ele cai. O voo é sempre reto: apertar para cima não faz ele subir. É um voo por
+  pulo: só volta depois de pisar no chão. Ele não faz curvas nem fica girando (no v36 voar em
+  círculos travava o jogo). Dá para usar depois do voo do pulo de novo
   no ar: apertando A no meio dele, o voo vira o voo em linha reta.
 - Dano de fogo (Bass sozinho e fundido): como o Mega Man, o Bass fica carbonizado, brilhando e em
   chamas, agora com a silhueta do Bass (da pose de dano), em vez do Bass normal com as cores do
