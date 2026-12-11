@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: 2A140C3E.
+CRC32 da ROM depois do patch: 63A6E810.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -193,6 +193,13 @@ O que muda:
     slide). Como o dash do Bass é mais inclinado e mais para a frente que o slide do Mega Man, o
     escudo é deslocado em cada quadro do dash (para a frente e para cima) e fica nas costas dele,
     atrás do cabelo, como no slide do Mega Man (sem isso ele ficava no chão, atrás dos pés).
+  - Corrigido: no dash do Bass o escudo ficava virado para o lado contrário (inclinado para trás,
+    como nas costas do Mega Man no slide, que é inclinado ao contrário do dash). Agora o desenho
+    do escudo no dash é espelhado e fica deitado nas costas do Bass, inclinado junto com ele. A
+    área do escudo que rebate tiros continua a mesma.
+  - Corrigido: subindo e descendo a escada com o escudo, o escudo balançava para o lado contrário
+    do Bass (quando o Bass ia para a esquerda, o escudo ia para a direita). Agora o escudo usa o
+    quadro da escada do outro lado do balanço e acompanha o Bass.
   - Corrigido: com o Proto Escudo equipado, depois de um tiro carregado o escudo ficava
     quebrado (só um pedacinho branco na frente do Bass) até ele mudar de pose. Os tiros
     carregados do Bass são maiores que os do Mega Man e eram enviados para a memória de vídeo
@@ -393,6 +400,14 @@ O que muda:
   de baixo continua. O tiro sai da boca do canhão. Na decolagem toca o
   som do chefe decolando. O rastro, verde na folha, fica branco e roxo-claro: a paleta do Bass
   fundido não tem verde (no chefe o rastro é um objeto à parte, com paleta própria).
+- Voo em linha reta do Bass fundido (botão A no ar, ideia do patch "Bass Update v36"): no ar
+  (pulando ou caindo), apertar A faz o Bass voar para a frente na mesma altura, com os mesmos
+  quadros e o mesmo rastro do voo acima, um pouco mais devagar que no v36 (3 pixels por quadro).
+  Segurando A ele continua voando por até 1,5 segundo; soltando A, batendo numa parede ou no fim
+  do tempo, ele cai. Apertando para cima durante o voo ele sobe um pouco (cerca de 25 pixels) e
+  depois cai. É um voo por pulo: só volta depois de pisar no chão. Ele não faz curvas nem fica
+  girando (no v36 voar em círculos travava o jogo). Dá para usar depois do voo do pulo de novo
+  no ar: apertando A no meio dele, o voo vira o voo em linha reta.
 - Dano de fogo (Bass sozinho e fundido): como o Mega Man, o Bass fica carbonizado, brilhando e em
   chamas, agora com a silhueta do Bass (da pose de dano), em vez do Bass normal com as cores do
   fogo por cima. Fundido também, sem as asas, como o Mega Man com o Super Adaptor no original.
@@ -428,8 +443,18 @@ O que muda:
   dente, na boca, viraram pele.
   O slide é só no botão A (SNES), como o dash do Rockman & Forte: no chão (parado, andando ou
   pousando), um toque no A desliza; no topo de uma escada o A também desliza. Baixo + pulo não faz
-  mais o slide: é um pulo normal. Fundido com o Treble o A não faz nada (o Bass fundido não
-  desliza), nem nas cenas em que o jogo controla o Bass.
+  mais o slide: é um pulo normal. Fundido com o Treble o A não desliza (o Bass fundido não
+  desliza); no ar, fundido, o A é o voo em linha reta (acima). Nas cenas em que o jogo controla
+  o Bass o A não faz nada.
+- Chute do Bass (ideia e animação do patch "Bass Update v36"): com o buster totalmente carregado,
+  segure para cima e solte o botão de tiro. No lugar do tiro carregado o Bass se abaixa, salta
+  girando e chuta, com as cores verdes da carga enquanto sobe; depois cai normalmente. Ele sobe
+  mais alto que no v36 (cerca de 46 pixels; no v36, 36). A área do chute fica em volta da perna e
+  vale em todos os quadros do giro e do chute (no v36 só 2 de cada 8 quadros acertavam): cada
+  inimigo leva o dano do tiro totalmente carregado uma vez por chute, e os inimigos que rebatem
+  o tiro carregado também rebatem o chute. Do agachamento ao fim do giro encostar num inimigo
+  não machuca o Bass. Só com o Bass sozinho (fundido o tiro carregado continua igual) e fora do
+  versus.
 - Bass sozinho: correndo e atirando usa a cabeça (de boca fechada), o peito e o braço do
   buster esticado do sprite 4A09 do Bass chefe, que andam juntos; o quadril e as pernas são
   os da corrida, no mesmo lugar e no mesmo passo, sem os braços da corrida balançando.
@@ -742,22 +767,18 @@ O que muda:
     Mega Man (andar, pulo, slide, tiros, as 8 armas), com os sprites e as cores dele:
     - Os movimentos básicos são os sprites originais do Proto Man na luta contra ele no Mega Man
       7: parado, pulo (subindo e caindo), pulo atirando (para frente), tiro, dano e o dash com o
-      escudo (no lugar do slide). A caminhada e a caminhada atirando vêm do Mega Man 2: The Power
-      Fighters (a folha que Gabriel Calmon enviou), alinhados pela cabeça como na animação
-      original. O desenho da folha é mais largo que o do Mega Man 7 (o capacete tem uns 28 pixels
-      de largura, no MM7 23, com a mesma altura): cada quadro perdeu uma coluna em cada cinco,
-      contadas a partir da frente do capacete, então a cabeça perde as mesmas colunas em todos os
-      quadros e a animação não treme; onde a coluna tirada era o contorno, o contorno passa para a
-      coluna ao lado. As cores são as do Proto Man do MM7: a peça verde do lado do capacete fica
-      cinza, e o branco do corpo e dos braços vira o cinza claro (o branco fica no capacete, como
-      no MM7). O raio de teletransporte dele é vermelho.
+      escudo (no lugar do slide). A caminhada e a caminhada atirando são as do patch "Bass Update
+      v36" (a animação nova de outro jogador, aprovada por Gabriel Calmon), quadro a quadro como
+      lá. O raio de teletransporte dele é vermelho.
     - Carregando o buster parado, ele faz a pose da luta do MM7 (escudo na frente, o punho para
       cima com a energia).
     - Tiros da luta do MM7: a bolinha amarela com o som do tiro dele, e o tiro carregado verde
       com o rastro de anéis (5 anéis carregado, 2 no meio carregado). O som do tiro carregado é o
       mesmo da luta.
     - O Proto Shield fica sempre com ele, como o do Mega Man no MM7: na frente quando está parado,
-      carregando ou no dash, e nas costas andando, pulando, atirando e levando dano. Nas costas
+      carregando, pulando ou no dash, e nas costas andando, atirando (também no pulo) e levando
+      dano. Pulando ele segura o escudo na frente com o braço (antes o escudo ia para as costas
+      no pulo), e no pulo o escudo também rebate os tiros de frente. Nas costas
       ele fica igual ao P.Shield equipado no Mega Man: o desenho do escudo nas costas do Mega Man
       (o oval escuro de borda vermelha), sempre inteiro, colado nas costas dele e quase todo
       escondido atrás do corpo: em cada linha do desenho a borda passa só 1 pixel das costas
@@ -859,8 +880,9 @@ Créditos:
   hansungkee), enviados por Gabriel Calmon.
 - Reggae da loja: "Reggae (MM7 style)" de BarylTDF (sprites em domínio público, usados com o
   crédito ao autor), enviados por Gabriel Calmon.
-- Proto Man caído (cena depois da última luta) e caminhada do Proto Man no Versus: da folha
-  "Protoman -- Mega Man 2: The Power Fighters" (Capcom), extraída por Solink, enviada por Gabriel
-  Calmon.
+- Proto Man caído (cena depois da última luta): da folha "Protoman -- Mega Man 2: The Power
+  Fighters" (Capcom), extraída por Solink, enviada por Gabriel Calmon.
+- Chute do Bass, voo em linha reta do Bass fundido e caminhada do Proto Man no Versus: ideias e
+  animações do patch "Bass Update v36", de outro jogador, aprovadas por Gabriel Calmon.
 - Metall da loja e retrato do Reggae na parede: gráficos do próprio jogo (Capcom), o Metall da
   fase de abertura e o Reggae da tela de senha errada.

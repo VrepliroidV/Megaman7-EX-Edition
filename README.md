@@ -12,7 +12,7 @@ Hack feita por **Repliroid do Futuro (Gabriel Calmon)**.
 
 ## Download
 
-- [Mega Man 7 EX Edition.bps](https://github.com/VrepliroidV/Megaman7-EX-Edition/raw/main/Mega%20Man%207%20EX%20Edition.bps) (recomendado, 410 KB)
+- [Mega Man 7 EX Edition.bps](https://github.com/VrepliroidV/Megaman7-EX-Edition/raw/main/Mega%20Man%207%20EX%20Edition.bps) (recomendado, 417 KB)
 - [Mega Man 7 EX Edition.ips](https://github.com/VrepliroidV/Megaman7-EX-Edition/raw/main/Mega%20Man%207%20EX%20Edition.ips) (4,7 MB)
 - [LEIAME - Mega Man 7 EX Edition.txt](https://github.com/VrepliroidV/Megaman7-EX-Edition/raw/main/LEIAME%20-%20Mega%20Man%207%20EX%20Edition.txt)
 
@@ -24,7 +24,7 @@ Os dois patches dão a mesma ROM; use só um deles.
 |---|---|
 | ROM necessária | Mega Man 7 (USA), original, sem header, 2 MB |
 | CRC32 da ROM original | `2D947536` |
-| CRC32 depois do patch | `2A140C3E` (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `63A6E810` (a ROM fica com 6 MB) |
 
 1. Baixe o patch `Mega Man 7 EX Edition.bps` (recomendado) ou o `Mega Man 7 EX Edition.ips`.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -52,9 +52,10 @@ A ROM não está incluída neste repositório.
   com as imagens do Mega Man & Bass.
 - **Campanha do Mega Man**: o Mega Man 7 original, como era.
 - **Campanha do Bass**: a história invertida, com Bass e Treble no lugar de Mega Man e Rush (e
-  vice-versa) e diálogos reescritos. O Bass tem tiros, dash, armas com cores próprias, fusão
-  com o Treble (T.Boost), T.Coil, T.Jet e T.Search, placas T.R.E.B.L.E., novas cenas, lutas
-  contra o Mega Man na torre do Wily e um final próprio.
+  vice-versa) e diálogos reescritos. O Bass tem tiros, dash, chute (buster carregado + cima),
+  armas com cores próprias, fusão com o Treble (T.Boost, com voo em linha reta no botão A),
+  T.Coil, T.Jet e T.Search, placas T.R.E.B.L.E., novas cenas, lutas contra o Mega Man na torre
+  do Wily e um final próprio.
 - **Loja do Reggae** no lugar da loja do Auto, com cenário no estilo do laboratório do Wily.
 - **Modo Versus** no menu do título, com as arenas das salas dos chefes e o Proto Man como
   terceiro lutador.
@@ -70,6 +71,8 @@ A lista completa e detalhada de mudanças está no
   AndrewHagArtist (Bass andando no final; agradecimento especial a hansungkee), BarylTDF
   ("Reggae (MM7 style)", domínio público) e Solink (folha do Proto Man de Mega Man 2: The Power
   Fighters).
+- Chute do Bass, voo em linha reta do Bass fundido e caminhada do Proto Man no Versus: ideias e
+  animações do patch "Bass Update v36", de outro jogador, aprovadas por Gabriel Calmon.
 - Mega Man 7, Mega Man & Bass e todos os personagens pertencem à Capcom. Este é um projeto de
   fã, gratuito e sem fins lucrativos.
 
