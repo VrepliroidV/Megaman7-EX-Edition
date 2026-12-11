@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: FE61553F.
+CRC32 da ROM depois do patch: F0BB8537.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -475,6 +475,9 @@ O que muda:
   agachamento ao fim do giro encostar num inimigo não machuca o Bass. Só no modo base: com o
   Bass sozinho e o buster escolhido (com o Proto Escudo ou outra arma o tiro carregado continua
   igual, sem chute; fundido também), e fora do versus.
+  Corrigido: o jogo travava em alguns inimigos (na fase do Slash Man, no alto da segunda escada,
+  por exemplo). A checagem do chute que roda em cada inimigo não funcionava quando o código do
+  inimigo a chamava no modo de 16 bits; agora ela funciona nos dois modos.
 - Dano do buster (Bass e Mega Man): no jogo original a meia carga dava o mesmo dano do tiro
   normal. Agora cada nível de carga dá 1 ponto a mais: tiro normal 1, meia carga 2 (antes 1) e
   carga total 3 (antes 2), e o chute 4. Isso vale para os chefes e para quase todos os inimigos.
