@@ -7,13 +7,21 @@ CRC32 da ROM depois do patch: 6AF95E02.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
-- Não é permitido modificá-la, distribuir versões alteradas nem reaproveitar o conteúdo dela
-  (código, gráficos, sons, telas, textos) em outros projetos sem permissão do autor, Repliroid
-  do Futuro.
-- Não é permitido vender, de nenhuma forma (ROMs, cartuchos repro, coletâneas).
+- É proibido modificá-la e é proibido postar versões modificadas dela em qualquer lugar
+  (sites, fóruns, YouTube, redes sociais, outros repositórios), por menor que seja a mudança.
+  Não há exceções.
+- É proibido reaproveitar o conteúdo dela (código, gráficos, sons, telas, textos) em outros
+  projetos.
+- É proibido vender, de nenhuma forma (ROMs, cartuchos repro, coletâneas).
 - Para divulgar, compartilhe o link da página oficial em vez de reenviar o patch:
   https://github.com/VrepliroidV/Megaman7-EX-Edition
-- Quer fazer algo baseado nela? Peça permissão antes.
+
+Sugestões e ajuda:
+Tem uma ideia ou quer ajudar em alguma coisa? Abra uma issue na página oficial, com a sua
+sugestão, em vez de modificar a hack (não envie versões modificadas nem pull requests):
+  https://github.com/VrepliroidV/Megaman7-EX-Edition/issues
+O autor, Repliroid do Futuro, lê todas as issues: o que ele aproveitar entra na hack, com os
+devidos créditos para quem sugeriu.
 
 O que muda:
 - Escolha de idioma: ao ligar o jogo, antes de tudo, vem a tela SELECT LANGUAGE / ESCOLHA O

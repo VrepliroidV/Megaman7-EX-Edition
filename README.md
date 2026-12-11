@@ -37,12 +37,21 @@ A ROM não está incluída neste repositório.
 ## Termos de uso
 
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
-- **Não é permitido modificá-la**, distribuir versões alteradas nem reaproveitar o conteúdo dela
-  (código, gráficos, sons, telas, textos) em outros projetos **sem permissão** do autor,
-  Repliroid do Futuro.
-- **Não é permitido vender**, de nenhuma forma (ROMs, cartuchos repro, coletâneas).
+- **É proibido modificá-la** e **é proibido postar versões modificadas** dela em qualquer lugar
+  (sites, fóruns, YouTube, redes sociais, outros repositórios), por menor que seja a mudança.
+  Não há exceções.
+- **É proibido reaproveitar o conteúdo dela** (código, gráficos, sons, telas, textos) em outros
+  projetos.
+- **É proibido vender**, de nenhuma forma (ROMs, cartuchos repro, coletâneas).
 - Para divulgar, compartilhe o link desta página em vez de reenviar o patch.
-- Quer fazer algo baseado nela? Peça permissão antes.
+
+## Sugestões e ajuda
+
+Tem uma ideia ou quer ajudar em alguma coisa? Abra uma
+[issue](https://github.com/VrepliroidV/Megaman7-EX-Edition/issues) neste repositório com a sua
+sugestão, em vez de modificar a hack (não envie versões modificadas nem pull requests). O autor,
+Repliroid do Futuro, lê todas as issues: o que ele aproveitar entra na hack, com os devidos
+créditos para quem sugeriu.
 
 ## O que tem
 
@@ -81,9 +90,18 @@ Os créditos completos estão no LEIAME.
 ## Terms of use (English)
 
 - This hack is shared for personal use, as a BPS / IPS patch.
-- **Do not modify it**, redistribute modified versions or reuse its content (code, graphics,
-  sounds, screens, texts) in other projects **without permission** from the author, Repliroid do
-  Futuro.
-- **Do not sell it** in any form (ROMs, repro carts, bundles).
+- **Modifying it is forbidden**, and so is **posting modified versions** of it anywhere (websites,
+  forums, YouTube, social media, other repositories), however small the change. There are no
+  exceptions.
+- **Reusing its content** (code, graphics, sounds, screens, texts) in other projects is
+  forbidden.
+- **Selling it is forbidden** in any form (ROMs, repro carts, bundles).
 - To share it, please link to this page instead of re-uploading the patch.
-- Want to make something based on it? Ask first.
+
+## Suggestions and help (English)
+
+Have an idea or want to help with something? Open an
+[issue](https://github.com/VrepliroidV/Megaman7-EX-Edition/issues) in this repository with your
+suggestion instead of modifying the hack (do not send modified versions or pull requests). The
+author, Repliroid do Futuro, reads every issue: what he uses goes into the hack, with proper
+credit to whoever suggested it.
