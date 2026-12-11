@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: AFDE33A7.
+CRC32 da ROM depois do patch: A2084468.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -195,11 +195,12 @@ O que muda:
     atrás do cabelo, como no slide do Mega Man (sem isso ele ficava no chão, atrás dos pés).
   - Corrigido: no dash do Bass o escudo ficava virado para o lado contrário (inclinado para trás,
     como nas costas do Mega Man no slide, que é inclinado ao contrário do dash). Agora o desenho
-    do escudo no dash é espelhado e fica deitado nas costas do Bass, inclinado junto com ele. O
-    desenho do slide do Mega Man não tem a borda de baixo do escudo (ali ela fica escondida atrás
-    do corpo dele); nas costas do Bass ela faltava, então ganhou mais um pedaço, feito com um
-    desenho do próprio escudo, e o oval fica inteiro. A área do escudo que rebate tiros continua
-    a mesma.
+    do escudo no dash é espelhado e fica nas costas do Bass, inclinado junto com ele, um pouco
+    para trás e para cima, saindo por trás das costas e do cabelo (mais à frente o cabelo cobria
+    metade dele e o escudo parecia cortado). O desenho do slide do Mega Man não tem a borda de
+    baixo do escudo (ali ela fica escondida atrás do corpo dele); nas costas do Bass ela faltava,
+    então ganhou mais um pedaço, feito com um desenho do próprio escudo, e o oval fica inteiro. A
+    área do escudo que rebate tiros continua a mesma.
   - Corrigido: subindo e descendo a escada com o escudo, o escudo balançava para o lado contrário
     do Bass (quando o Bass ia para a esquerda, o escudo ia para a direita). Agora o escudo usa o
     quadro da escada do outro lado do balanço e acompanha o Bass.
@@ -452,8 +453,10 @@ O que muda:
 - Chute do Bass (ideia e animação do patch "Bass Update v36", de TurianX9): com o buster
   totalmente carregado, segure para cima e solte o botão de tiro. No lugar do tiro carregado o
   Bass se abaixa, salta girando e chuta, com as cores verdes da carga enquanto sobe (o detalhe
-  roxo da bochecha e o olho continuam roxos); depois cai normalmente. Ele sobe mais alto que no
-  v36 (cerca de 46 pixels; no v36, 36). A área do chute fica em volta da perna e vale em todos os
+  roxo da bochecha e o olho continuam roxos); depois cai normalmente. O salto vai na diagonal,
+  para a frente: ele anda para o lado em que está virado na velocidade do pulo (sobe uns 46
+  pixels enquanto avança uns 30, e pousa uns 58 pixels à frente); numa parede ele sobe reto.
+  Ele sobe mais alto que no v36 (no v36, 36 pixels). A área do chute fica em volta da perna e vale em todos os
   quadros do giro e do chute (no v36 só 2 de cada 8 quadros acertavam): cada inimigo leva o dano
   do tiro totalmente carregado uma vez por chute, e os inimigos que rebatem o tiro carregado
   também rebatem o chute. Do agachamento ao fim do giro encostar num inimigo não machuca o Bass.
@@ -654,7 +657,7 @@ O que muda:
   o espaço ficou livre.
   No rolo dos créditos, depois de "Agradecimentos", entram três páginas novas no mesmo estilo:
   "Sprites Extras" (ANDREWHAGARTIST, CHAOTICPRINCE7, ACE_SPARK, GRIM e BARYLTDF),
-  "Agradecimento Especial" (HANSUNGKEE) e "Hack feita por" (Repliroid do Futuro (Gabriel
+  "Agradecimento Especial" (HANSUNGKEE e TURIANX9) e "Hack feita por" (Repliroid do Futuro (Gabriel
   Calmon)); em inglês, "Hack made by". O resto dos créditos segue igual depois delas.
   Na tela de agradecimento o logo da CAPCOM fica no meio da tela, na mesma posição da tela da
   CAPCOM do começo do jogo (antes ficava em cima do texto "Obrigado por jogar!" e, numa versão
