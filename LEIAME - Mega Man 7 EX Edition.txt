@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: 6AF95E02.
+CRC32 da ROM depois do patch: FE61553F.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -468,12 +468,18 @@ O que muda:
   roxo da bochecha e o olho continuam roxos); depois cai normalmente. O salto vai na diagonal,
   para a frente: ele anda para o lado em que está virado na velocidade do pulo (sobe uns 46
   pixels enquanto avança uns 30, e pousa uns 58 pixels à frente); numa parede ele sobe reto.
-  Ele sobe mais alto que no v36 (no v36, 36 pixels). A área do chute fica em volta da perna e vale em todos os
-  quadros do giro e do chute (no v36 só 2 de cada 8 quadros acertavam): cada inimigo leva o dano
-  do tiro totalmente carregado uma vez por chute, e os inimigos que rebatem o tiro carregado
-  também rebatem o chute. Do agachamento ao fim do giro encostar num inimigo não machuca o Bass.
-  Só no modo base: com o Bass sozinho e o buster escolhido (com o Proto Escudo ou outra arma o
-  tiro carregado continua igual, sem chute; fundido também), e fora do versus.
+  Ele sobe mais alto que no v36 (no v36, 36 pixels). A área do chute fica em volta da perna e
+  vale em todos os quadros do giro e do chute (no v36 só 2 de cada 8 quadros acertavam): cada
+  inimigo leva uma vez por chute o dano do tiro totalmente carregado mais 1 (4 pontos nos
+  chefes, que têm 28), e os inimigos que rebatem o tiro carregado também rebatem o chute. Do
+  agachamento ao fim do giro encostar num inimigo não machuca o Bass. Só no modo base: com o
+  Bass sozinho e o buster escolhido (com o Proto Escudo ou outra arma o tiro carregado continua
+  igual, sem chute; fundido também), e fora do versus.
+- Dano do buster (Bass e Mega Man): no jogo original a meia carga dava o mesmo dano do tiro
+  normal. Agora cada nível de carga dá 1 ponto a mais: tiro normal 1, meia carga 2 (antes 1) e
+  carga total 3 (antes 2), e o chute 4. Isso vale para os chefes e para quase todos os inimigos.
+  O único grupo de inimigos que levava 2 / 2 / 4 passa a levar 2 / 3 / 4. Os inimigos que só
+  levam 1 da carga, os que rebatem e os imunes continuam como no original.
 - Bass sozinho: correndo e atirando usa a cabeça (de boca fechada), o peito e o braço do
   buster esticado do sprite 4A09 do Bass chefe, que andam juntos; o quadril e as pernas são
   os da corrida, no mesmo lugar e no mesmo passo, sem os braços da corrida balançando.
