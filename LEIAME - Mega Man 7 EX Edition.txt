@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: CDB901FC.
+CRC32 da ROM depois do patch: D19E7FA6.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -289,6 +289,8 @@ O que muda:
   foi mexida: a listra usa os laranjas que já existem nela, e a luz roxa é um sprite pequeno por
   cima da cápsula, nas cores do Bass. Só na campanha do Bass; no versus as barras continuam como
   no original.
+- Menu de pausa: as 14 cápsulas ao lado das barras de energia (as que parecem a barra de vida
+  deitada) agora têm a luz roxa, com os mesmos roxos da luz da barra de vida, no lugar da amarela.
 - Menu de armas: M.BUSTER virou B.BUSTER e S.ADAPT virou T.BOOST. O ícone do B.Buster era o
   do Mega Man; agora é o primeiro tiro roxo do Bass.
 - Treble no lugar do Beat: o Bass já começa o jogo com ele (jogo novo e senha), com as 4
