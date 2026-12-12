@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: D1A89AB4.
+CRC32 da ROM depois do patch: FCABE102.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -222,6 +222,12 @@ O que muda:
     numa tira só, que passava por cima dos desenhos do escudo. Agora eles ocupam só a parte que o
     tiro carregado do Mega Man ocupa no jogo original (sem mudar nada no desenho dos tiros), e o
     escudo fica inteiro.
+  - Corrigido: com o Proto Escudo equipado, o tiro do Bass parado saía uns 8 pixels abaixo da
+    ponta do buster (e 2 pixels mais à frente). Com o escudo o jogo usa outros quadros para o tiro
+    parado (o primeiro ainda é a pose parada, e o tiro sai nele), e esses quadros não estavam na
+    tabela da ponta do buster do Bass: o tiro pegava a posição do Mega Man. Agora eles usam a ponta
+    do buster da pose de tiro do Bass, e o tiro sai do mesmo lugar que sem o escudo (normal, meia
+    carga e carga total). Andando, pulando e na escada o tiro já saía certo.
   Na campanha do Mega Man as conversas são as originais.
 - Fase do Shade Man: o Rush parado que sobrava do antigo encontro (e dava dano ao encostar) foi
   removido.
