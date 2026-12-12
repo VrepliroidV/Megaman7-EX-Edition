@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: FCABE102.
+CRC32 da ROM depois do patch: CDB901FC.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -280,8 +280,15 @@ O que muda:
   jogo original. A do T.Search (fase do Freeze Man) tem o Treble roxo do ícone do T.Search, e a
   do T.Jet (fase do Junk Man) tem a bolinha roxa do ícone do T.Jet (era vermelha). Na fase do
   Junk Man a caixa ainda aparecia azul: lá a paleta dos itens é a mesma da barra de vida, e os
-  roxos iam para outra paleta; agora a caixa usa uma cópia dessa paleta com os roxos (a barra de
-  vida continua com o azul dela).
+  roxos iam para outra paleta; agora a caixa usa uma cópia dessa paleta com os roxos (a paleta da
+  barra de vida não muda).
+- Barra de vida do Bass nas cores dele: na cápsula embaixo da barra, a listra azul agora é laranja
+  (vermelho nas pontas, laranja, dourado e o brilho branco no meio) e a luz amarela agora é roxa
+  (os dois roxos da bochecha do Bass, com o ponto branco no meio; fundido com o Treble também).
+  A paleta da barra é a mesma dos itens das fases (tanques, cápsulas de energia), então ela não
+  foi mexida: a listra usa os laranjas que já existem nela, e a luz roxa é um sprite pequeno por
+  cima da cápsula, nas cores do Bass. Só na campanha do Bass; no versus as barras continuam como
+  no original.
 - Menu de armas: M.BUSTER virou B.BUSTER e S.ADAPT virou T.BOOST. O ícone do B.Buster era o
   do Mega Man; agora é o primeiro tiro roxo do Bass.
 - Treble no lugar do Beat: o Bass já começa o jogo com ele (jogo novo e senha), com as 4
@@ -313,6 +320,9 @@ O que muda:
   chama amarela atrás dele continua a mesma).
 - Loja do Reggae: o cursor da lista de itens anda para o lado do direcional (direita escolhe o item
   da direita, esquerda o da esquerda); antes andava ao contrário.
+- Loja do Reggae: na descrição do T.Search, a linha "Dá ao Treble o poder de" tinha 23 letras e
+  saía para fora da caixa (que cabe 22; com "Rush" ela cabia). Agora o "de" desce para a linha de
+  baixo: "Dá ao Treble o poder / de procurar por itens / e passagens secretas.".
 - Rosto do Bass com os sprites dele mesmo (os do Bass chefe):
   - Falando nas cenas, ele abre e fecha a boca com o quadro de fala dele, no ritmo dele.
   - Parado, ele pisca como o Bass chefe: pisca uma vez, um pouco depois pisca duas vezes,
