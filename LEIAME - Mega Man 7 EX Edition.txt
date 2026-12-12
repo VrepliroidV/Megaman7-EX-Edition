@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: F0BB8537.
+CRC32 da ROM depois do patch: 23DB23EF.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -465,7 +465,9 @@ O que muda:
 - Chute do Bass (ideia e animação do patch "Bass Update v36", de TurianX9): com o buster
   totalmente carregado, segure para cima e solte o botão de tiro. No lugar do tiro carregado o
   Bass se abaixa, salta girando e chuta, com as cores verdes da carga enquanto sobe (o detalhe
-  roxo da bochecha e o olho continuam roxos); depois cai normalmente. O salto vai na diagonal,
+  roxo da bochecha e o olho continuam roxos), com um som próprio (o efeito 27 do jogo, o mais
+  parecido com o do chute na versão do Anniversary Collection; antes o chute não tinha som);
+  depois cai normalmente. O salto vai na diagonal,
   para a frente: ele anda para o lado em que está virado na velocidade do pulo (sobe uns 46
   pixels enquanto avança uns 30, e pousa uns 58 pixels à frente); numa parede ele sobe reto.
   Ele sobe mais alto que no v36 (no v36, 36 pixels). A área do chute fica em volta da perna e
