@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: ECA266BB.
+CRC32 da ROM depois do patch: A36250FD.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -45,15 +45,15 @@ O que muda:
   personagem escolhido. O VERSUS continua indo direto para o modo versus.
   - MEGA MAN: a campanha original do Mega Man 7 inteira, como era, em português: a introdução
     com o Auto e a Roll, o Dr. Light, as fases, os chefes, o Bass e o Treble como inimigos, a
-    loja do Auto, o castelo do Wily e o final, tudo sem as mudanças deste patch (só três: na
+    loja do Auto, o castelo do Wily e o final, tudo sem as mudanças deste patch (só quatro: na
     introdução o caminhão do Auto para antes do degrau que vem antes do bloco alto, e parado
     ele fica parado mesmo: sem balançar e com as esteiras quietas; no original ele parava com a
     frente atravessando o degrau; e no fim dos créditos, na última caminhada no fogo, depois de
     "e CAPCOM e Toda Equipe." aparece "Hack feita por: Repliroid do Futuro (Gabriel Calmon)",
     em inglês "Hack made by"; e a frase embaixo do nome do chefe na apresentação dele, como
-    na campanha do Bass, veja abaixo). A tela de
-    senha é a original, com as senhas originais do jogo. Depois do final volta para a tela
-    título (e a seleção de personagem).
+    na campanha do Bass, veja abaixo; e o 9 do Bass na tela de senha, também abaixo). A tela de
+    senha é a original, com as senhas originais do jogo (e as novas, com o 9). Depois do final
+    volta para a tela título (e a seleção de personagem).
   - BASS: a campanha do Bass, com tudo o que está descrito abaixo.
   As duas campanhas são independentes: as senhas de uma não servem na outra. (Por dentro: a
   ROM agora tem 6 MB; a campanha do Mega Man roda de cópias das partes do jogo original que o
@@ -510,6 +510,32 @@ O que muda:
   o Super Bass também tem as faíscas roxas, nos mesmos tons (a paleta dele não tem esses roxos
   no mesmo lugar, então os desenhos das faíscas são trocados quando ele funde ou se separa).
   No versus e na campanha do Mega Man continuam como no original. Num save state feito antes desta versão as faíscas só mudam ao entrar numa fase.
+- Cores das armas no Bass (regra de Gabriel Calmon): com uma arma escolhida, só o capacete com as
+  aletas, os ombros, o peito, os antebraços, o canhão do buster e as coxas pegam as cores da arma.
+  As mãos, as botas, os bíceps, a placa do quadril embaixo do cinto e a faixa do capacete em volta
+  do rosto ficam nos cinzas da forma base, com todas as armas (o cinza mais escuro dessas partes
+  virou o cinza médio). Vale em todos os quadros do Bass sozinho (parado, piscando, correndo,
+  pulando, atirando, na escada, no slide e no dash, levando dano) e no Bass agachado das cenas da
+  história; nas piscadas da carga e no chute essas partes piscam e ficam roxas junto com o resto,
+  como antes. Os quadros foram conferidos por ele, quadro a quadro, nas folhas de revisão: pixels
+  que deviam ficar cinza ou pegar a cor, alguns redesenhados, o antebraço nos disparos do Junk
+  Shield, da Scorch Wheel e da Wild Coil e a mão perto da cabeça no dash pintados por ele; e a
+  piscada do Bass parado agora tem exatamente os mesmos pixels do quadro parado. As artes da tela
+  de weapon get seguem a mesma regra, a partir de um exemplo pintado por ele (o da Scorch Wheel).
+  Fundido com o Treble, no versus e na campanha do Mega Man nada muda. Num save state feito antes
+  desta versão, as cores novas aparecem depois de trocar de arma ou de entrar numa fase.
+- Senha com o 9 do Bass (nas duas campanhas): a tela de senha ganhou um 9º rosto, o do Bass, com
+  fundo roxo e o número 9 no mesmo estilo dos outros números. É a imagem do Bass da seleção de
+  personagem (a do Mega Man & Bass) reduzida para 32x32, com o olho preto, em 15 cores (a paleta de
+  sprites que estava vazia nessa tela). Com B e Y os rostos passam por 1, 2, ..., 8, 9 e voltam ao
+  1 (e ao contrário). As senhas sem nenhum 9 (as do jogo original e as de versões anteriores deste
+  patch) continuam valendo como antes. As senhas que o jogo mostra agora sempre têm pelo menos um 9:
+  são um formato novo, com os 16 números de 1 a 9, que tem espaço para mais 2 bits além dos 48 do
+  jogo: neles ficam o L e o 2º E do T.R.E.B.L.E. (antes guardados dentro dos bits dos tanques e do
+  S.Adaptor), e a conferência da senha conta esses 2 bits também. Uma senha com 9 digitada errado
+  é recusada como senha errada (num teste, trocando um número de cada vez, as 24 variações foram
+  recusadas). As senhas com 9 só servem nesta hack. Na campanha do Mega Man o 9 funciona do mesmo
+  jeito (lá sem o L e o E); fora da tela de senha ela continua igual ao jogo original.
 - Dano do buster (Bass e Mega Man): no jogo original a meia carga dava o mesmo dano do tiro
   normal. Agora cada nível de carga dá 1 ponto a mais: tiro normal 1, meia carga 2 (antes 1) e
   carga total 3 (antes 2), e o chute 4. Isso vale para os chefes e para quase todos os inimigos.
@@ -696,7 +722,8 @@ O que muda:
   - O S.Adaptor só vem com as 6 letras. O Reggae na loja fala em "T, R, E, B, L e E".
   - Senhas: as letras L e E (Slash) também ficam na senha. As senhas de versões anteriores
     continuam valendo com os mesmos tanques; quem tinha o S.Adaptor fica com T, R, E, B e L e
-    precisa pegar o E da fase do Slash Man.
+    precisa pegar o E da fase do Slash Man. Nas senhas novas (as com o 9 do Bass, veja acima) o L
+    e o E têm bits próprios.
 - Final do jogo: nos créditos, quem anda em direção à tela na frente do castelo em chamas é o
   Bass, com a sombra dele embaixo (no lugar do Mega Man). As 4 animações do original continuam:
   olhos abertos com o sorriso, a boca aberta, e as duas com uma piscada nos 3 últimos passos.
@@ -925,6 +952,9 @@ Créditos:
   as do próprio Rush, recoloridas.
 - Arte do Bass da tela de weapon get: a arte do Bass do Mega Man & Bass (Capcom), tirada da ROM
   daquele jogo e pintada com as cores das armas do Mega Man 7 (ideia de Gabriel Calmon).
+- Rosto do Bass na tela de senha (o 9): a imagem do Bass da tela "Escolha seu herói" do Mega Man &
+  Bass (Capcom), a mesma da seleção de personagem, reduzida para 32x32 com o olho preto (versão
+  escolhida por Gabriel Calmon); o número 9 é o 6 do próprio jogo virado.
 - Ícone de vida do Bass: do Rockman & Forte (Capcom), extraído da ROM enviada por Gabriel Calmon e
   recolorido com a paleta do sprite do Bass.
 - Ícone do T.Search: o ícone do Treble (G.BOOST) do Rockman & Forte (Capcom), extraído da ROM

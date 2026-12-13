@@ -24,7 +24,7 @@ Os dois patches dão a mesma ROM; use só um deles.
 |---|---|
 | ROM necessária | Mega Man 7 (USA), original, sem header, 2 MB |
 | CRC32 da ROM original | `2D947536` |
-| CRC32 depois do patch | `ECA266BB` (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `A36250FD` (a ROM fica com 6 MB) |
 
 1. Baixe o patch `Mega Man 7 EX Edition.bps` (recomendado) ou o `Mega Man 7 EX Edition.ips`.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -68,6 +68,9 @@ créditos para quem sugeriu.
 - **Loja do Reggae** no lugar da loja do Auto, com cenário no estilo do laboratório do Wily.
 - **Modo Versus** no menu do título, com as arenas das salas dos chefes e o Proto Man como
   terceiro lutador.
+- **Senha com o 9 do Bass**: a tela de senha ganha o rosto do Bass como 9º número, nas duas
+  campanhas. As senhas novas sempre têm um 9 e guardam também as letras L e E do T.R.E.B.L.E.;
+  as senhas sem 9 (do jogo original e das versões anteriores) continuam valendo.
 
 A lista completa e detalhada de mudanças está no
 [LEIAME - Mega Man 7 EX Edition.txt](LEIAME%20-%20Mega%20Man%207%20EX%20Edition.txt).
