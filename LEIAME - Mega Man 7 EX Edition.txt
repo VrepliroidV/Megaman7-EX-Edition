@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: A36250FD.
+CRC32 da ROM depois do patch: D7736C41.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -504,6 +504,10 @@ O que muda:
   Corrigido: na sala de alguns chefes (o Freeze Man, por exemplo) o chute ficava sem as cores
   dele (o Bass continuava laranja): o chefe devolve a paleta normal do Bass a cada quadro. Agora,
   quando a paleta é devolvida no meio do chute, as cores do chute voltam por cima.
+  Quando a perna acerta um inimigo (qualquer um: também os que o chute não machuca e os que
+  rebatem o tiro), o Bass volta para trás no resto do chute, na mesma velocidade com que ia para a
+  frente, ainda virado para o lado do chute (ideia de Gabriel Calmon; antes ele atravessava o
+  inimigo e, no fim do giro, levava o dano de encostar nele). Com uma parede atrás, ele para nela.
 - Faíscas da carga do buster: as pequenas eram azuis e as da carga completa verdes; agora são
   roxas, nos tons do tiro do B.Buster (as pequenas no roxo escuro, as da carga completa num roxo
   mais claro e no branco), com qualquer arma e durante a piscada da carga. Fundido com o Treble,
