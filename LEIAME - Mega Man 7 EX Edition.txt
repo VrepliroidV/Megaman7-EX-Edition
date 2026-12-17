@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: D7736C41.
+CRC32 da ROM depois do patch: C6A32F65.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -475,6 +475,12 @@ O que muda:
   (que no Rockman & Forte são vermelhos e aqui ficavam marrons) são cinza escuro, o mesmo cinza com
   todas as armas, como o olho do Bass na tela de weapon get; e os dois pixels pretos em volta do
   dente, na boca, viraram pele.
+  Cores do dash refeitas a partir dos quadros pintados por Gabriel Calmon (a forma normal e a
+  Freeze Cracker): antes as cores do dash ficavam chapadas, sem o brilho do Bass parado, e algumas
+  partes das pernas ficavam pretas (o que mais aparecia com a Freeze Cracker, a cor mais clara).
+  Agora os 5 quadros têm os mesmos tons e brilhos do Bass parado, as pernas pegam a cor da arma, e
+  as mãos (com os dedos), as botas e o pedaço do braço entre a ombreira e o antebraço ficam nos
+  cinzas da forma base, com todas as armas, como nas outras poses.
   O slide é só no botão A (SNES), como o dash do Rockman & Forte: no chão (parado, andando ou
   pousando), um toque no A desliza; no topo de uma escada o A também desliza. Baixo + pulo não faz
   mais o slide: é um pulo normal. Fundido com o Treble o A não desliza (o Bass fundido não
@@ -641,7 +647,11 @@ O que muda:
     por arma, em até 5 paletas de 15; a tela tinha uma paleta livre a mais, a 2, que era do
     laboratório). As cores do Bass durante o jogo com cada arma agora são as mesmas da arte (antes
     eram um pouco diferentes): no sprite, o cinza claro, o cinza médio e o cinza escuro da armadura
-    e os três laranjas das aletas pegam as cores da arte que ficam no lugar desses tons. A arte fica no mesmo lugar da tela do Mega Man & Bass (no
+    e os três laranjas das aletas pegam as cores da arte que ficam no lugar desses tons. Na arte, o
+    antebraço, a cintura e os ombros (que tinham como cor principal um tom mais escuro da barbatana)
+    agora usam a cor clara da barbatana do capacete, com o tom médio dela na sombra e o brilho em
+    branco, nas 8 armas (escolha de Gabriel Calmon); as coxas continuam cinza. A arte fica no
+    mesmo lugar da tela do Mega Man & Bass (no
     canto direito) e começa 16 pixels abaixo do topo da área da arte, para nada dela ficar na faixa
     de cima que desliza junto com a placa de metal quando a arte entra (antes a ponta da barbatana
     se separava do resto); por isso as últimas 8 linhas das pernas ficam cortadas embaixo. (Antes
