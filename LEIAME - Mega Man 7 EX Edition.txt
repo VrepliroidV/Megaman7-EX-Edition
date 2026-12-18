@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: A432F6CA.
+CRC32 da ROM depois do patch: B0684E60.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -873,7 +873,9 @@ O que muda:
     - O Proto Shield fica sempre com ele, como o do Mega Man no MM7: na frente quando está parado,
       carregando, pulando ou no dash, e nas costas andando, atirando (também no pulo) e levando
       dano. Pulando ele segura o escudo na frente com o braço (antes o escudo ia para as costas
-      no pulo), e no pulo o escudo também rebate os tiros de frente. Nas costas
+      no pulo), e no pulo o escudo também rebate os tiros de frente. No pulo (subindo e caindo)
+      não aparece mais o escudo das costas junto com o da frente (antes a borda vermelha dele
+      ficava aparecendo atrás das costas, do capacete até a cintura, e atrás da perna). Nas costas
       ele fica igual ao P.Shield equipado no Mega Man: o desenho do escudo nas costas do Mega Man
       (o oval escuro de borda vermelha), sempre inteiro, colado nas costas dele e quase todo
       escondido atrás do corpo: em cada linha do desenho a borda passa só 1 pixel das costas
