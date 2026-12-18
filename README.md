@@ -7,7 +7,7 @@ jogado em **português (BR)** ou em **inglês** (escolha ao ligar).
 Hack feita por **Repliroid do Futuro (Gabriel Calmon)**.
 
 ![Tela de título](images/titulo.png) ![Seleção de personagem](images/selecao_personagem.png)
-![Gameplay](images/gameplay_1.png) ![Gameplay](images/gameplay_2.png)
+![Bass parado](images/bass_parado.png) ![Bass andando](images/bass_andando.png)
 ![Tela de pausa](images/pausa.png) ![Modo Versus](images/versus.png)
 
 ## Download
