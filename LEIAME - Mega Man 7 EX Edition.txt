@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: B0684E60.
+CRC32 da ROM depois do patch: 375E66F1.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -43,6 +43,9 @@ O que muda:
   bolinha da tela título) escolhe com esquerda/direita (som do cursor da seleção de fases); START, A ou B confirmam (som de escolha da seleção de
   fases), o cursor pisca e a tela escurece. Depois vem o jogo novo ou a tela de senha do
   personagem escolhido. O VERSUS continua indo direto para o modo versus.
+  Na tela de senha, o X volta para o menu do título, como no Mega Man 7 original, com o cursor
+  já em PASSWORD (antes a tela escurecia e a senha abria de novo, com uma senha embaralhada:
+  os Reggaes e o 9 do Bass).
   - MEGA MAN: a campanha original do Mega Man 7 inteira, como era, em português: a introdução
     com o Auto e a Roll, o Dr. Light, as fases, os chefes, o Bass e o Treble como inimigos, a
     loja do Auto, o castelo do Wily e o final, tudo sem as mudanças deste patch (só quatro: na
