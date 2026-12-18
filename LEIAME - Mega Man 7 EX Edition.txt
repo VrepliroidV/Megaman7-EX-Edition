@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: C6A32F65.
+CRC32 da ROM depois do patch: 4EEF7666.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -530,8 +530,8 @@ O que muda:
   como antes. Os quadros foram conferidos por ele, quadro a quadro, nas folhas de revisão: pixels
   que deviam ficar cinza ou pegar a cor, alguns redesenhados, o antebraço nos disparos do Junk
   Shield, da Scorch Wheel e da Wild Coil e a mão perto da cabeça no dash pintados por ele; e a
-  piscada do Bass parado agora tem exatamente os mesmos pixels do quadro parado. As artes da tela
-  de weapon get seguem a mesma regra, a partir de um exemplo pintado por ele (o da Scorch Wheel).
+  piscada do Bass parado agora tem exatamente os mesmos pixels do quadro parado. A arte da tela de
+  weapon get usa as mesmas cores do sprite com cada arma (veja a tela de weapon get, abaixo).
   Fundido com o Treble, no versus e na campanha do Mega Man nada muda. Num save state feito antes
   desta versão, as cores novas aparecem depois de trocar de arma ou de entrar numa fase.
 - Senha com o 9 do Bass (nas duas campanhas): a tela de senha ganhou um 9º rosto, o do Bass, com
@@ -637,21 +637,14 @@ O que muda:
   - A tela de weapon get vem logo depois do teletransporte, sem o laboratório: a tela escurece e,
     menos de 1 segundo depois, as placas de metal fecham e a arte entra. No lugar do Mega Man
     aparece a arte do Bass do Mega Man & Bass (a imagem dele dando um soco, da tela de "fase
-    completa" depois de um chefe), tirada da ROM daquele jogo pixel por pixel, sem redução, com as
-    cores das armas do Mega Man 7: a armadura (que lá é preta e cinza) usa as 4 cores da armadura
-    do Mega Man na arte dele para a arma, as partes pretas grossas da armadura viram o tom mais
-    escuro dessa cor, e a barbatana e os detalhes laranja usam as 4 cores claras dele para a arma;
-    o rosto, as luvas, as gemas azuis e o contorno preto ficam com as cores do Mega Man & Bass nas
-    8 armas (menos o olho, que lá é vermelho-amarronzado: ficou preto) (na Scorch Wheel a armadura
-    usa um vermelho próprio, porque as cores do Mega Man ficavam laranja no Bass; cerca de 23 cores
-    por arma, em até 5 paletas de 15; a tela tinha uma paleta livre a mais, a 2, que era do
-    laboratório). As cores do Bass durante o jogo com cada arma agora são as mesmas da arte (antes
-    eram um pouco diferentes): no sprite, o cinza claro, o cinza médio e o cinza escuro da armadura
-    e os três laranjas das aletas pegam as cores da arte que ficam no lugar desses tons. Na arte, o
-    antebraço, a cintura e os ombros (que tinham como cor principal um tom mais escuro da barbatana)
-    agora usam a cor clara da barbatana do capacete, com o tom médio dela na sombra e o brilho em
-    branco, nas 8 armas (escolha de Gabriel Calmon); as coxas continuam cinza. A arte fica no
-    mesmo lugar da tela do Mega Man & Bass (no
+    completa" depois de um chefe), tirada da ROM daquele jogo pixel por pixel, sem redução, e
+    repintada por Gabriel Calmon nas cores do Bass do Mega Man 7 (a forma normal). Com cada arma a
+    arte usa as mesmas cores do Bass durante o jogo: os três tons da armadura e os três laranjas
+    das aletas e dos detalhes (antebraço, cintura e ombros) pegam as cores da arma, como no sprite;
+    o rosto, as luvas, as gemas, o branco, o contorno preto, as coxas (cinza) e o olho (cinza
+    escuro) ficam iguais nas 8 armas (cerca de 22 cores por arma, em até 5 paletas de 15; a tela
+    tinha uma paleta livre a mais, a 2, que era do laboratório). A arte fica no mesmo lugar da
+    tela do Mega Man & Bass (no
     canto direito) e começa 16 pixels abaixo do topo da área da arte, para nada dela ficar na faixa
     de cima que desliza junto com a placa de metal quando a arte entra (antes a ponta da barbatana
     se separava do resto); por isso as últimas 8 linhas das pernas ficam cortadas embaixo. (Antes
@@ -965,7 +958,8 @@ Créditos:
   modos enviada por Gabriel Calmon (o autor não aparece na folha); a terra e a poeira da busca são
   as do próprio Rush, recoloridas.
 - Arte do Bass da tela de weapon get: a arte do Bass do Mega Man & Bass (Capcom), tirada da ROM
-  daquele jogo e pintada com as cores das armas do Mega Man 7 (ideia de Gabriel Calmon).
+  daquele jogo, repintada por Gabriel Calmon nas cores do Bass do Mega Man 7 e com as cores de
+  cada arma do jogo.
 - Rosto do Bass na tela de senha (o 9): a imagem do Bass da tela "Escolha seu herói" do Mega Man &
   Bass (Capcom), a mesma da seleção de personagem, reduzida para 32x32 com o olho preto (versão
   escolhida por Gabriel Calmon); o número 9 é o 6 do próprio jogo virado.
