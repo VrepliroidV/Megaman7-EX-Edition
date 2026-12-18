@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: 4EEF7666.
+CRC32 da ROM depois do patch: A432F6CA.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -475,7 +475,7 @@ O que muda:
   (que no Rockman & Forte são vermelhos e aqui ficavam marrons) são cinza escuro, o mesmo cinza com
   todas as armas, como o olho do Bass na tela de weapon get; e os dois pixels pretos em volta do
   dente, na boca, viraram pele.
-  Cores do dash refeitas a partir dos quadros pintados por Gabriel Calmon (a forma normal e a
+  Cores do dash refeitas a partir dos quadros pintados por Samuel_X7 (a forma normal e a
   Freeze Cracker): antes as cores do dash ficavam chapadas, sem o brilho do Bass parado, e algumas
   partes das pernas ficavam pretas (o que mais aparecia com a Freeze Cracker, a cor mais clara).
   Agora os 5 quadros têm os mesmos tons e brilhos do Bass parado, as pernas pegam a cor da arma, e
@@ -638,7 +638,7 @@ O que muda:
     menos de 1 segundo depois, as placas de metal fecham e a arte entra. No lugar do Mega Man
     aparece a arte do Bass do Mega Man & Bass (a imagem dele dando um soco, da tela de "fase
     completa" depois de um chefe), tirada da ROM daquele jogo pixel por pixel, sem redução, e
-    repintada por Gabriel Calmon nas cores do Bass do Mega Man 7 (a forma normal). Com cada arma a
+    repintada por Samuel_X7 nas cores do Bass do Mega Man 7 (a forma normal). Com cada arma a
     arte usa as mesmas cores do Bass durante o jogo: os três tons da armadura e os três laranjas
     das aletas e dos detalhes (antebraço, cintura e ombros) pegam as cores da arma, como no sprite;
     o rosto, as luvas, as gemas, o branco, o contorno preto, as coxas (cinza) e o olho (cinza
@@ -744,8 +744,9 @@ O que muda:
   o espaço ficou livre.
   No rolo dos créditos, depois de "Agradecimentos", entram três páginas novas no mesmo estilo:
   "Sprites Extras" (ANDREWHAGARTIST, CHAOTICPRINCE7, ACE_SPARK, GRIM e BARYLTDF),
-  "Agradecimento Especial" (HANSUNGKEE e TURIANX9) e "Hack feita por" (Repliroid do Futuro (Gabriel
-  Calmon)); em inglês, "Hack made by". O resto dos créditos segue igual depois delas.
+  "Agradecimento Especial" (HANSUNGKEE, TURIANX9 e SAMUEL_X7; em inglês, "Special Thanks") e
+  "Hack feita por" (Repliroid do Futuro (Gabriel Calmon)); em inglês, "Hack made by". O resto
+  dos créditos segue igual depois delas.
   Na tela de agradecimento o logo da CAPCOM fica no meio da tela, na mesma posição da tela da
   CAPCOM do começo do jogo (antes ficava em cima do texto "Obrigado por jogar!" e, numa versão
   anterior do patch, embaixo, fora do centro).
@@ -958,8 +959,11 @@ Créditos:
   modos enviada por Gabriel Calmon (o autor não aparece na folha); a terra e a poeira da busca são
   as do próprio Rush, recoloridas.
 - Arte do Bass da tela de weapon get: a arte do Bass do Mega Man & Bass (Capcom), tirada da ROM
-  daquele jogo, repintada por Gabriel Calmon nas cores do Bass do Mega Man 7 e com as cores de
-  cada arma do jogo.
+  daquele jogo, repintada por Samuel_X7 nas cores do Bass do Mega Man 7 e com as cores de cada
+  arma do jogo.
+- Sprites novos do dash (as cores refeitas, na forma normal e com as armas) e a correção de
+  cores da arte do weapon get: Samuel_X7 (também nos agradecimentos especiais dos créditos do
+  jogo).
 - Rosto do Bass na tela de senha (o 9): a imagem do Bass da tela "Escolha seu herói" do Mega Man &
   Bass (Capcom), a mesma da seleção de personagem, reduzida para 32x32 com o olho preto (versão
   escolhida por Gabriel Calmon); o número 9 é o 6 do próprio jogo virado.

@@ -24,7 +24,7 @@ Os dois patches dão a mesma ROM; use só um deles.
 |---|---|
 | ROM necessária | Mega Man 7 (USA), original, sem header, 2 MB |
 | CRC32 da ROM original | `2D947536` |
-| CRC32 depois do patch | `4EEF7666` (a ROM fica com 6 MB) |
+| CRC32 depois do patch | `A432F6CA` (a ROM fica com 6 MB) |
 
 1. Baixe o patch `Mega Man 7 EX Edition.bps` (recomendado) ou o `Mega Man 7 EX Edition.ips`.
 2. Aplique na ROM original com um programa de patch, como o Floating IPS (Flips), o beat ou o
@@ -85,6 +85,7 @@ A lista completa e detalhada de mudanças está no
   Fighters).
 - Chute do Bass, voo em linha reta do Bass fundido e caminhada do Proto Man no Versus: ideias e
   animações do patch "Bass Update v36", de TurianX9, aprovadas por Gabriel Calmon.
+- Sprites novos do dash e correção de cores da arte do weapon get: Samuel_X7.
 - Mega Man 7, Mega Man & Bass e todos os personagens pertencem à Capcom. Este é um projeto de
   fã, gratuito e sem fins lucrativos.
 
