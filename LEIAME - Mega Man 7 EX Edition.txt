@@ -3,7 +3,7 @@ Mega Man 7 EX Edition
 Aplicar em: Mega Man 7 (USA) original, 2 MB, sem header, CRC32 2D947536.
 A ROM fica com 6 MB depois do patch, com o jogo em português ou em inglês (escolha ao ligar).
 Use sempre a ROM original sem modificações, não uma que já recebeu uma versão anterior do patch.
-CRC32 da ROM depois do patch: 375E66F1.
+CRC32 da ROM depois do patch: D776197E.
 
 Termos de uso:
 - Esta hack é distribuída para uso pessoal, como patch BPS / IPS.
@@ -71,6 +71,9 @@ O que muda:
   marquinhas escuras embaixo dos olhos também ficaram roxas.
 - Abertura antes da tela título (a mesma nas duas campanhas): o texto diz "O mundo saudava
   Mega Man." (em inglês "The world hailed Mega Man."), combinando com a imagem do Mega Man.
+- Demonstração da tela título: quem joga é o Mega Man, como no jogo original (antes o Bass jogava
+  a demonstração gravada para o Mega Man e caía no buraco). Quando ela termina, a abertura começa
+  de novo; apertando START no meio dela, aparece o menu do título.
 - Introdução: o Bass não anda mais no caminhão do Auto e o Dr. Light não aparece. A história
   começa onde o Wily foge: sem o "READY", logo depois que a tela clareia o Bass chega pela
   esquerda, vindo por cima do bloco alto onde o caminhão do Auto parava no original: ele entra
@@ -238,6 +241,9 @@ O que muda:
   em cima da mão. O Bass fundido também levanta a mão (antes ficava parado com o item flutuando
   em cima da cabeça): o mesmo quadro de mão para cima, com as asas e as cores do Bass fundido
   (cinto e detalhes dourados). O fim da fusão continua igual.
+  As cores do quadro de mão para cima seguem as dos outros quadros do Bass: o peito, o antebraço
+  levantado e as coxas pegam a cor da arma (antes o peito ficava cinza claro e a coxa da frente
+  tinha uma listra laranja e branca), com retoques de Gabriel Calmon.
 - Ovo do Slash Man: quando a gosma acerta, o Bass fica vermelho com uma paleta própria (tons de
   vermelho do escuro ao claro, sozinho e fundido) e a gosma fica em cima da cabeça dele (antes
   ficava deslocada).
@@ -445,6 +451,8 @@ O que muda:
   pulo: só volta depois de pisar no chão. Ele não faz curvas nem fica girando (no v36 voar em
   círculos travava o jogo). Dá para usar depois do voo do pulo de novo
   no ar: apertando A no meio dele, o voo vira o voo em linha reta.
+- Atordoado (o pisão do Junk Man no chão): o Bass sentado no chão fica virado para o mesmo lado
+  que estava em pé (antes os dois quadros dessa pose ficavam virados para o lado contrário).
 - Dano de fogo (Bass sozinho e fundido): como o Mega Man, o Bass fica carbonizado, brilhando e em
   chamas, agora com a silhueta do Bass (da pose de dano), em vez do Bass normal com as cores do
   fogo por cima. Fundido também, sem as asas, como o Mega Man com o Super Adaptor no original.
@@ -663,6 +671,10 @@ O que muda:
     música para, toca o som da primeira porta abrindo (mais baixo, como se fosse longe) e nesse
     momento o Bass diz "Aí vem ele!". Ele vira para a esquerda e se abaixa (o quadro do Bass
     agachado/danificado do jogo original, com as cores da arma, apoiado no chão como o Mega Man).
+    O Bass agachado segue a regra das cores das armas dos outros quadros (mãos, botas e a faixa do
+    capacete em volta do rosto nos cinzas fixos, com o retoque de Gabriel Calmon na faixa) e tem a
+    marca roxa embaixo do olho como no jogo original, com o pixel roxo a mais do quadro parado;
+    antes esse Bass da cena ainda tinha as cores antigas.
     A porta da sala abre com a animação e o som dela, o Mega Man entra correndo (onde a porta é
     mais alta que o chão, ele pula de lá e cai no chão; na sala do Cloud Man, onde há um buraco
     entre a porta e a plataforma, ele sai da porta e pula o buraco até a plataforma) e a porta
